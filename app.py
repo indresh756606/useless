@@ -3,7 +3,3 @@ def sum_n_numbers(*x):
     for i in x:
         total += i
     return total    
-
-
-
-        
