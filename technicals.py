@@ -1,5 +1,5 @@
-ram = 8
-cpu = 2.5
+ram = 32
+cpu = 3.1
 
-gpu = 13
-speed = 3.0
+gpu = 16
+speed = 2.0
